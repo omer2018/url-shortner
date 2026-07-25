@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pycache/
+*.pyc
+.pytest_cache/
+app/*.db
+app/*.db-journal
+app/*.db-wal
+app/*.db-shm
